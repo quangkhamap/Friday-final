@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friday - AI CV Screening</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <span>FRIDAY</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#evaluate">Evaluate CV</a>
+                    <a href="#chat">AI Chat</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>AI-Powered CV Analysis & Screening</h1>
+            <p>Get instant AI analysis of your CV and chat directly with our AI recruiter for personalized feedback.</p>
+            <a href="#evaluate" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Simple steps to get AI-powered CV analysis</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h3>Fill Your Info</h3>
+                    <p>Enter your personal information, education, experience, and skills in our simple form.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Analysis</h3>
+                    <p>Our AI analyzes your profile and matches it with your target position requirements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Chat with AI</h3>
+                    <p>Get detailed feedback and ask questions through our interactive AI chat interface.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Candidate Form Section -->
+    <section class="candidate-section" id="evaluate">
+        <div class="container">
+            <div class="section-title">
+                <h2>CV Evaluation</h2>
+                <p>Enter your information for AI-powered analysis</p>
+            </div>
+            <div class="candidate-container">
+                <form class="candidate-form" id="candidateForm">
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" class="form-control" placeholder="john.doe@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="+1 234 567 8900">
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Location</label>
+                                <input type="text" id="location" class="form-control" placeholder="City, Country">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-graduation-cap"></i> Education Background</h3>
+                        <div class="form-group">
+                            <label for="educationLevel">Highest Education Level *</label>
+                            <select id="educationLevel" class="form-control" required>
+                                <option value="">Select education level</option>
+                                <option value="highschool">High School</option>
+                                <option value="college">College</option>
+                                <option value="bachelor">Bachelor's Degree</option>
+                                <option value="master">Master's Degree</option>
+                                <option value="phd">PhD</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="degree">Degree / Major</label>
+                            <input type="text" id="degree" class="form-control" placeholder="Computer Science, Business Administration...">
+                        </div>
+                        <div class="form-group">
+                            <label for="university">University / Institution</label>
+                            <input type="text" id="university" class="form-control" placeholder="University name">
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-briefcase"></i> Work Experience</h3>
+                        <div class="form-group">
+                            <label for="totalExperience">Total Years of Experience *</label>
+                            <select id="totalExperience" class="form-control" required>
+                                <option value="0">No experience</option>
+                                <option value="1">1 year</option>
+                                <option value="2">2 years</option>
+                                <option value="3">3 years</option>
+                                <option value="4">4 years</option>
+                                <option value="5">5+ years</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="currentRole">Current/Most Recent Position</label>
+                            <input type="text" id="currentRole" class="form-control" placeholder="Software Engineer, Marketing Manager...">
+                        </div>
+                        <div class="form-group">
+                            <label for="currentCompany">Current/Most Recent Company</label>
+                            <input type="text" id="currentCompany" class="form-control" placeholder="Company name">
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-code"></i> Skills & Competencies</h3>
+                        <div class="form-group">
+                            <label for="technicalSkills">Technical Skills *</label>
+                            <textarea id="technicalSkills" class="form-control" rows="3" placeholder="JavaScript, React, Python, SQL, AWS, Docker..." required></textarea>
+                            <small>Separate skills with commas</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="softSkills">Soft Skills</label>
+                            <textarea id="softSkills" class="form-control" rows="2" placeholder="Communication, Leadership, Problem-solving..."></textarea>
+                            <small>Separate skills with commas</small>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-bullseye"></i> Target Position</h3>
+                        <div class="form-group">
+                            <label for="targetPosition">Desired Position *</label>
+                            <select id="targetPosition" class="form-control" required>
+                                <option value="">Select target position</option>
+                                <option value="frontend">Frontend Developer</option>
+                                <option value="backend">Backend Developer</option>
+                                <option value="fullstack">Fullstack Developer</option>
+                                <option value="data-scientist">Data Scientist</option>
+                                <option value="mobile">Mobile Developer</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="customPositionGroup" style="display: none;">
+                            <label for="customPosition">Specify Position</label>
+                            <input type="text" id="customPosition" class="form-control" placeholder="Enter your desired position">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary" id="analyzeBtn">
+                            <i class="fas fa-magic"></i> Analyze & Chat with AI
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="resetBtn">
+                            <i class="fas fa-redo"></i> Reset Form
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Section -->
+    <section class="chat-section" id="chat">
+        <div class="container">
+            <div class="section-title">
+                <h2>Chat with AI Recruiter</h2>
+                <p>Discuss your CV analysis results and get personalized career advice</p>
+            </div>
+            <div class="chat-container">
+                <div id="watson-chat-widget"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <span>FRIDAY</span>
+                </div>
+                <p>AI-Powered Recruitment Assistant</p>
+                <div class="footer-links">
+                    <a href="#features">How It Works</a>
+                    <a href="#evaluate">CV Analysis</a>
+                    <a href="#chat">AI Chat</a>
+                </div>
+                <p>&copy; 2025 Friday. AI-driven recruitment assistant.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Watson Orchestrate Chat Widget -->
+    <script>
+        window.wxOConfiguration = {
+            orchestrationID: "8c1d08d3b5ea413ab7707b1bf538d92d_e5d254b3-dfba-4f5d-87fc-5bb8f3f3d43e",
+            hostURL: "https://ca-tor.watson-orchestrate.cloud.ibm.com",
+            rootElementID: "watson-chat-widget",
+            deploymentPlatform: "ibmcloud",
+            crn: "crn:v1:bluemix:public:watsonx-orchestrate:ca-tor:a/8c1d08d3b5ea413ab7707b1bf538d92d:e5d254b3-dfba-4f5d-87fc-5bb8f3f3d43e::",
+            chatOptions: {
+                agentId: "6ad1a006-bc17-4aad-9eb6-fb4d76fb061d",
+            }
+        };
+
+        // Load Watson Chat with retry mechanism
+        function loadWatsonChat() {
+            const script = document.createElement('script');
+            script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+            script.onload = function() {
+                if (typeof wxoLoader !== 'undefined') {
+                    wxoLoader.init();
+                    console.log('Watson chat loaded successfully');
+                }
+            };
+            script.onerror = function() {
+                console.error('Failed to load Watson chat script');
+                document.getElementById('watson-chat-widget').innerHTML = `
+                    <div class="chat-error">
+                        <h3>Chat Unavailable</h3>
+                        <p>Unable to load AI chat interface. Please check your connection or try again later.</p>
+                    </div>
+                `;
+            };
+            document.head.appendChild(script);
+        }
+
+        // Load chat after page is fully loaded
+        window.addEventListener('load', function() {
+            setTimeout(loadWatsonChat, 1000);
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
